@@ -1,0 +1,167 @@
+2025-11-26T17:06:08: 
+2025-11-26T17:06:08:   You can now view your Streamlit app in your browser.
+2025-11-26T17:06:08: 
+2025-11-26T17:06:08:   Local URL: http://localhost:8501
+2025-11-26T17:06:08:   Network URL: http://192.168.2.168:8501
+2025-11-26T17:06:08:   External URL: http://49.205.177.202:8501
+2025-11-26T17:06:08: 
+2025-11-26T17:30:09: ⚠️ WARNING: Configuration issues detected:
+2025-11-26T17:30:09:   - SSH_PASSWORD is set to default/weak password
+2025-11-26T17:30:09:   - CAMERA_PASSWORD is set to default/weak password
+2025-11-26T17:30:09: 
+2025-11-26T17:30:09: Please set environment variables or create a .env file with secure passwords
+2025-11-26T17:30:09:   Stopping...
+2025-11-26T17:30:34: 
+2025-11-26T17:30:34:   You can now view your Streamlit app in your browser.
+2025-11-26T17:30:34: 
+2025-11-26T17:30:34:   Local URL: http://localhost:8502
+2025-11-26T17:30:34:   Network URL: http://192.168.2.168:8502
+2025-11-26T17:30:34:   External URL: http://49.205.177.202:8502
+2025-11-26T17:30:34: 
+2025-11-26T17:43:19: ⚠️ WARNING: Configuration issues detected:
+2025-11-26T17:43:19:   - SSH_PASSWORD is set to default/weak password
+2025-11-26T17:43:19:   - CAMERA_PASSWORD is set to default/weak password
+2025-11-26T17:43:19: 
+2025-11-26T17:43:19: Please set environment variables or create a .env file with secure passwords
+2025-11-26T17:43:19:   Stopping...
+2025-11-26T17:43:19: 
+2025-11-26T17:43:19:   You can now view your Streamlit app in your browser.
+2025-11-26T17:43:19: 
+2025-11-26T17:43:19:   Local URL: http://localhost:8501
+2025-11-26T17:43:19:   Network URL: http://192.168.2.168:8501
+2025-11-26T17:43:19:   External URL: http://49.205.177.202:8501
+2025-11-26T17:43:19: 
+2025-11-26T17:47:51: ⚠️ WARNING: Configuration issues detected:
+2025-11-26T17:47:51:   - SSH_PASSWORD is set to default/weak password
+2025-11-26T17:47:51:   - CAMERA_PASSWORD is set to default/weak password
+2025-11-26T17:47:51: 
+2025-11-26T17:47:51: Please set environment variables or create a .env file with secure passwords
+2025-11-26T17:47:51:   Stopping...
+2025-11-26T17:47:52: 
+2025-11-26T17:47:52:   You can now view your Streamlit app in your browser.
+2025-11-26T17:47:52: 
+2025-11-26T17:47:52:   Local URL: http://localhost:8502
+2025-11-26T17:47:52:   Network URL: http://192.168.2.168:8502
+2025-11-26T17:47:52:   External URL: http://49.205.177.202:8502
+2025-11-26T17:47:52: 
+2025-11-26T17:48:12:   Stopping...
+2025-11-26T17:48:16: 
+2025-11-26T17:48:16:   You can now view your Streamlit app in your browser.
+2025-11-26T17:48:16: 
+2025-11-26T17:48:16:   Local URL: http://localhost:8502
+2025-11-26T17:48:16:   Network URL: http://192.168.2.168:8502
+2025-11-26T17:48:16:   External URL: http://49.205.177.202:8502
+2025-11-26T17:48:16: 
+2025-12-03T13:35:43: 
+2025-12-03T13:35:43:   You can now view your Streamlit app in your browser.
+2025-12-03T13:35:43: 
+2025-12-03T13:35:43:   Local URL: http://localhost:8502
+2025-12-03T13:35:43:   Network URL: http://192.168.2.168:8502
+2025-12-03T13:35:43:   External URL: http://49.205.177.202:8502
+2025-12-03T13:35:43: 
+2025-12-03T13:36:46:   Stopping...
+2025-12-03T13:36:47: 
+2025-12-03T13:36:47:   You can now view your Streamlit app in your browser.
+2025-12-03T13:36:47: 
+2025-12-03T13:36:47:   Local URL: http://localhost:8502
+2025-12-03T13:36:47:   Network URL: http://192.168.2.168:8502
+2025-12-03T13:36:47:   External URL: http://49.205.177.202:8502
+2025-12-03T13:36:47: 
+2025-12-03T15:53:31: ⚠️ WARNING: Configuration issues detected:
+2025-12-03T15:53:31:   - SSH_PASSWORD is set to default/weak password
+2025-12-03T15:53:31:   - CAMERA_PASSWORD is set to default/weak password
+2025-12-03T15:53:31: 
+2025-12-03T15:53:31: Please set environment variables or create a .env file with secure passwords
+2025-12-03T15:53:31:   Stopping...
+2025-12-03T16:12:55: 
+2025-12-03T16:12:55:   You can now view your Streamlit app in your browser.
+2025-12-03T16:12:55: 
+2025-12-03T16:12:55:   Local URL: http://localhost:8501
+2025-12-03T16:12:55:   Network URL: http://192.168.2.168:8501
+2025-12-03T16:12:55:   External URL: http://49.205.177.202:8501
+2025-12-03T16:12:55: 
+2025-12-03T16:13:45: ⚠️ WARNING: Configuration issues detected:
+2025-12-03T16:13:45:   - SSH_PASSWORD is set to default/weak password
+2025-12-03T16:13:45:   - CAMERA_PASSWORD is set to default/weak password
+2025-12-03T16:13:45: 
+2025-12-03T16:13:45: Please set environment variables or create a .env file with secure passwords
+2025-12-03T16:13:45:   Stopping...
+2025-12-03T16:13:46: 
+2025-12-03T16:13:46:   You can now view your Streamlit app in your browser.
+2025-12-03T16:13:46: 
+2025-12-03T16:13:46:   Local URL: http://localhost:8502
+2025-12-03T16:13:46:   Network URL: http://192.168.2.168:8502
+2025-12-03T16:13:46:   External URL: http://49.205.177.202:8502
+2025-12-03T16:13:46: 
+2025-12-04T12:32:08: 
+2025-12-04T12:32:08:   You can now view your Streamlit app in your browser.
+2025-12-04T12:32:08: 
+2025-12-04T12:32:08:   Local URL: http://localhost:8502
+2025-12-04T12:32:08:   Network URL: http://192.168.2.168:8502
+2025-12-04T12:32:08:   External URL: http://49.205.177.202:8502
+2025-12-04T12:32:08: 
+2025-12-04T12:32:24:   Stopping...
+2025-12-04T12:32:25: 
+2025-12-04T12:32:25:   You can now view your Streamlit app in your browser.
+2025-12-04T12:32:25: 
+2025-12-04T12:32:25:   Local URL: http://localhost:8502
+2025-12-04T12:32:25:   Network URL: http://192.168.2.168:8502
+2025-12-04T12:32:25:   External URL: http://49.205.177.202:8502
+2025-12-04T12:32:25: 
+2025-12-04T15:49:44: 
+2025-12-04T15:49:44:   You can now view your Streamlit app in your browser.
+2025-12-04T15:49:44: 
+2025-12-04T15:49:44:   Local URL: http://localhost:8501
+2025-12-04T15:49:44:   Network URL: http://192.168.2.168:8501
+2025-12-04T15:49:44:   External URL: http://49.205.177.202:8501
+2025-12-04T15:49:44: 
+2025-12-04T15:49:49:   Stopping...
+2025-12-04T15:49:50: 
+2025-12-04T15:49:50:   You can now view your Streamlit app in your browser.
+2025-12-04T15:49:50: 
+2025-12-04T15:49:50:   Local URL: http://localhost:8502
+2025-12-04T15:49:50:   Network URL: http://192.168.2.168:8502
+2025-12-04T15:49:50:   External URL: http://49.205.177.202:8502
+2025-12-04T15:49:50: 
+2025-12-10T10:33:25: ⚠️ WARNING: Configuration issues detected:
+2025-12-10T10:33:25:   - SSH_PASSWORD is set to default/weak password
+2025-12-10T10:33:25:   - CAMERA_PASSWORD is set to default/weak password
+2025-12-10T10:33:25: 
+2025-12-10T10:33:25: Please set environment variables or create a .env file with secure passwords
+2025-12-10T10:33:25:   Stopping...
+2025-12-10T12:24:58: 
+2025-12-10T12:24:58:   You can now view your Streamlit app in your browser.
+2025-12-10T12:24:58: 
+2025-12-10T12:24:58:   Local URL: http://localhost:8502
+2025-12-10T12:24:58:   Network URL: http://192.168.2.168:8502
+2025-12-10T12:24:58:   External URL: http://49.205.177.202:8502
+2025-12-10T12:24:58: 
+2025-12-10T12:26:15:   Stopping...
+2025-12-10T12:26:15: 
+2025-12-10T12:26:15:   You can now view your Streamlit app in your browser.
+2025-12-10T12:26:15: 
+2025-12-10T12:26:15:   Local URL: http://localhost:8502
+2025-12-10T12:26:15:   Network URL: http://192.168.2.168:8502
+2025-12-10T12:26:15:   External URL: http://49.205.177.202:8502
+2025-12-10T12:26:15: 
+2025-12-15T12:28:34: 
+2025-12-15T12:28:34:   You can now view your Streamlit app in your browser.
+2025-12-15T12:28:34: 
+2025-12-15T12:28:34:   Local URL: http://localhost:8502
+2025-12-15T12:28:34:   Network URL: http://192.168.2.168:8502
+2025-12-15T12:28:34:   External URL: http://49.205.177.202:8502
+2025-12-15T12:28:34: 
+2025-12-24T15:45:43: 
+2025-12-24T15:45:43:   You can now view your Streamlit app in your browser.
+2025-12-24T15:45:43: 
+2025-12-24T15:45:43:   Local URL: http://localhost:8502
+2025-12-24T15:45:43:   Network URL: http://192.168.2.168:8502
+2025-12-24T15:45:43:   External URL: http://49.205.177.202:8502
+2025-12-24T15:45:43: 
+2025-12-30T14:33:48: 
+2025-12-30T14:33:48:   You can now view your Streamlit app in your browser.
+2025-12-30T14:33:48: 
+2025-12-30T14:33:48:   Local URL: http://localhost:8502
+2025-12-30T14:33:48:   Network URL: http://192.168.2.168:8502
+2025-12-30T14:33:48:   External URL: http://49.205.177.202:8502
+2025-12-30T14:33:48: 

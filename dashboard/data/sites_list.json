@@ -1,0 +1,526 @@
+[
+  {
+    "site_name": "abohar-i",
+    "zerotier_ip": "10.147.17.147"
+  },
+  {
+    "site_name": "bang-i/apmc/yeshwantpura",
+    "zerotier_ip": "10.147.17.44"
+  },
+  {
+    "site_name": "barhi",
+    "zerotier_ip": "10.147.17.84"
+  },
+  {
+    "site_name": "chanalon",
+    "zerotier_ip": "10.147.17.89"
+  },
+  {
+    "site_name": "chandausi-i",
+    "zerotier_ip": "10.147.17.193"
+  },
+  {
+    "site_name": "chandausi-ii",
+    "zerotier_ip": "10.147.17.1"
+  },
+  {
+    "site_name": "edathala,aluva",
+    "zerotier_ip": "10.147.17.80"
+  },
+  {
+    "site_name": "gadwal(peg)",
+    "zerotier_ip": "10.147.17.70"
+  },
+  {
+    "site_name": "hosur (peg)",
+    "zerotier_ip": "10.147.17.145"
+  },
+  {
+    "site_name": "jahangirabad-i",
+    "zerotier_ip": "10.147.17.59"
+  },
+  {
+    "site_name": "jahangirabad-ii",
+    "zerotier_ip": "10.147.17.29"
+  },
+  {
+    "site_name": "jaspur",
+    "zerotier_ip": "10.147.17.33"
+  },
+  {
+    "site_name": "kadapa (part-i)",
+    "zerotier_ip": "10.147.17.55"
+  },
+  {
+    "site_name": "kakkanad",
+    "zerotier_ip": "10.147.17.41"
+  },
+  {
+    "site_name": "kanjikode/pallakad",
+    "zerotier_ip": "10.147.17.125"
+  },
+  {
+    "site_name": "kashipur-i",
+    "zerotier_ip": "10.147.17.91"
+  },
+  {
+    "site_name": "kashipur-ii",
+    "zerotier_ip": "10.147.17.158"
+  },
+  {
+    "site_name": "khatima",
+    "zerotier_ip": "10.147.17.192"
+  },
+  {
+    "site_name": "mannargudi",
+    "zerotier_ip": "10.147.17.120"
+  },
+  {
+    "site_name": "muzaffar nagar-i",
+    "zerotier_ip": "10.147.17.76"
+  },
+  {
+    "site_name": "nabha",
+    "zerotier_ip": "10.147.17.169"
+  },
+  {
+    "site_name": "ropar(peg)",
+    "zerotier_ip": "10.147.17.182"
+  },
+  {
+    "site_name": "singanallur acc and icd",
+    "zerotier_ip": "10.147.17.38"
+  },
+  {
+    "site_name": "sonepat",
+    "zerotier_ip": "10.147.17.7"
+  },
+  {
+    "site_name": "sriganganagar-i",
+    "zerotier_ip": "10.147.17.71"
+  },
+  {
+    "site_name": "sriganganagar-ii",
+    "zerotier_ip": "10.147.17.202"
+  },
+  {
+    "site_name": "udumalpet",
+    "zerotier_ip": "10.147.17.235"
+  },
+  {
+    "site_name": "bijnor",
+    "zerotier_ip": "10.147.17.225"
+  },
+  {
+    "site_name": "hanumangarh-i",
+    "zerotier_ip": "10.147.17.129"
+  },
+  {
+    "site_name": "ongole",
+    "zerotier_ip": "10.147.17.92"
+  },
+  {
+    "site_name": "hanumangarh-ii",
+    "zerotier_ip": "10.147.17.219"
+  },
+  {
+    "site_name": "kanjikode/pallakad",
+    "zerotier_ip": "10.147.17.125"
+  },
+  {
+    "site_name": "malda",
+    "zerotier_ip": "10.147.17.196"
+  },
+  {
+    "site_name": "Munger Gate II",
+    "zerotier_ip": "10.147.17.142"
+  },
+  {
+    "site_name": "Munger Gate I",
+    "zerotier_ip": "10.147.17.121"
+  },
+  {
+    "site_name": "BHOPAL I",
+    "zerotier_ip": "10.147.17.200"
+  },
+  {
+    "site_name": "GARSHANKAR",
+    "zerotier_ip": "10.147.17.217"
+  },
+  {
+    "site_name": "Akola II",
+    "zerotier_ip": "10.147.17.181"
+  },
+  {
+    "site_name": "Nidamanur",
+    "zerotier_ip": "10.147.17.86"
+  },
+  {
+    "site_name": "Mogra",
+    "zerotier_ip": "10.147.17.73"
+  },
+  {
+    "site_name": "Davangere",
+    "zerotier_ip": "10.147.17.250"
+  },
+  {
+    "site_name": "Sohagpur",
+    "zerotier_ip": "10.147.17.69"
+  },
+  {
+    "site_name": "SRIMADHOPUR",
+    "zerotier_ip": "10.147.17.107"
+  },
+  {
+    "site_name": "SRIMODHPUR",
+    "zerotier_ip": "10.147.17.107"
+  },
+  {
+    "site_name": "MIRAJ",
+    "zerotier_ip": "10.147.17.156"
+  },
+  {
+    "site_name": "SANGLI",
+    "zerotier_ip": "10.147.17.5"
+  },
+  {
+    "site_name": "KUNNAMTHANAM",
+    "zerotier_ip": "10.147.17.57"
+  },
+  {
+    "site_name": "ETAWAH",
+    "zerotier_ip": "10.147.17.165"
+  },
+  {
+    "site_name": "Akola I",
+    "zerotier_ip": "10.147.17.54"
+  },
+  {
+    "site_name": "GARDEN REACH",
+    "zerotier_ip": "10.147.17.163"
+  },
+  {
+    "site_name": "GUDIVADA",
+    "zerotier_ip": "10.147.17.140"
+  },
+  {
+    "site_name": "NARGUND",
+    "zerotier_ip": "10.147.17.241"
+  },
+  {
+    "site_name": "CHARKHI DADRI",
+    "zerotier_ip": "10.147.17.96"
+  },
+  {
+    "site_name": "SIKAR",
+    "zerotier_ip": "10.147.17.66"
+  },
+  {
+    "site_name": "KHAGARIA",
+    "zerotier_ip": "10.147.17.151"
+  },
+  {
+    "site_name": "LADWA",
+    "zerotier_ip": "10.147.17.172"
+  },
+  {
+    "site_name": "CHHINDWARA(PEG)",
+    "zerotier_ip": "10.147.17.39"
+  },
+  {
+    "site_name": "KAIKALUR",
+    "zerotier_ip": "10.147.17.94"
+  },
+  {
+    "site_name": "KHARAGPUR",
+    "zerotier_ip": "10.147.17.223"
+  },
+  {
+    "site_name": "SOUNDATTI",
+    "zerotier_ip": "10.147.17.204"
+  },
+  {
+    "site_name": "BALAGHAT",
+    "zerotier_ip": "10.147.17.253"
+  },
+  {
+    "site_name": "AMBERNATH",
+    "zerotier_ip": "10.147.17.13"
+  },
+  {
+    "site_name": "BHOGPUR",
+    "zerotier_ip": "10.147.17.249"
+  },
+  {
+    "site_name": "GULBARGA II",
+    "zerotier_ip": "10.147.17.56"
+  },
+  {
+    "site_name": "JHUNJHUNU",
+    "zerotier_ip": "10.147.17.177"
+  },
+  {
+    "site_name": "MOHALI GATE",
+    "zerotier_ip": "10.147.17.93"
+  },
+  {
+    "site_name": "MOHALI WB",
+    "zerotier_ip": "10.147.17.210"
+  },
+  {
+    "site_name": "SIDDIPET",
+    "zerotier_ip": "10.147.17.248"
+  },
+  {
+    "site_name": "BIDAR",
+    "zerotier_ip": "10.147.17.168"
+  },
+  {
+    "site_name": "RAMPUR",
+    "zerotier_ip": "10.147.17.95"
+  },
+  {
+    "site_name": "MANDI GOVINDGARH",
+    "zerotier_ip": "10.147.17.246"
+  },
+  {
+    "site_name": "BURHANPUR",
+    "zerotier_ip": "10.147.17.194"
+  },
+  {
+    "site_name": "GOLA GOKARNATH",
+    "zerotier_ip": "10.147.17.83"
+  },
+  {
+    "site_name": "SANRANGPUR I",
+    "zerotier_ip": "10.147.17.88"
+  },
+  {
+    "site_name": "SANRANGPUR II",
+    "zerotier_ip": "10.147.17.173"
+  },
+  {
+    "site_name": "PATHANKOT DB",
+    "zerotier_ip": "10.147.17.138"
+  },
+  {
+    "site_name": "SORBHOG",
+    "zerotier_ip": "10.147.17.198"
+  },
+  {
+    "site_name": "BALASORE II",
+    "zerotier_ip": "10.147.17.252"
+  },
+  {
+    "site_name": "INDRI",
+    "zerotier_ip": "10.147.17.68"
+  },
+  {
+    "site_name": "VIRUDHUNAGAR GATE",
+    "zerotier_ip": "10.147.17.53"
+  },
+  {
+    "site_name": "BILASPUR I",
+    "zerotier_ip": "10.147.17.137"
+  },
+  {
+    "site_name": "HARDOI (PEG)",
+    "zerotier_ip": "10.147.17.154"
+  },
+  {
+    "site_name": "RAIGARH I",
+    "zerotier_ip": "10.147.17.87"
+  },
+  {
+    "site_name": "CHOMU",
+    "zerotier_ip": "10.147.17.112"
+  },
+  {
+    "site_name": "RAIGARH II",
+    "zerotier_ip": "10.147.17.209"
+  },
+  {
+    "site_name": "DEOLI",
+    "zerotier_ip": "10.147.17.40"
+  },
+  {
+    "site_name": "DHUBRI",
+    "zerotier_ip": "10.147.17.233"
+  },
+  {
+    "site_name": "VIRUDHUNAGAR(PEG)",
+    "zerotier_ip": "10.147.17.53"
+  },
+  {
+    "site_name": "HUBLI I",
+    "zerotier_ip": "10.147.17.208"
+  },
+  {
+    "site_name": "BELGAUM",
+    "zerotier_ip": "10.147.17.77"
+  },
+  {
+    "site_name": "HOSHIARPUR",
+    "zerotier_ip": "10.147.17.174"
+  },
+  {
+    "site_name": "DHARWAD GATE",
+    "zerotier_ip": "10.147.17.215"
+  },
+  {
+    "site_name": "DHARWAD WB",
+    "zerotier_ip": "10.147.17.178"
+  },
+  {
+    "site_name": "THOOTHUKUDI CFS",
+    "zerotier_ip": "10.147.17.101"
+  },
+  {
+    "site_name": "BILASPUR II (PEG)",
+    "zerotier_ip": "10.147.17.111"
+  },
+  {
+    "site_name": "BIKANER II",
+    "zerotier_ip": "10.147.17.227"
+  },
+  {
+    "site_name": "BAHRAICH",
+    "zerotier_ip": "10.147.17.108"
+  },
+  {
+    "site_name": "BARAN",
+    "zerotier_ip": "10.147.17.206"
+  },
+  {
+    "site_name": "DIMAPUR",
+    "zerotier_ip": "10.147.17.123"
+  },
+  {
+    "site_name": "BHATAPARA I",
+    "zerotier_ip": "10.147.17.82"
+  },
+  {
+    "site_name": "BHATAPARA II",
+    "zerotier_ip": "10.147.17.242"
+  },
+  {
+    "site_name": "CUDDALORE 2",
+    "zerotier_ip": "10.147.17.78"
+  },
+  {
+    "site_name": "JORHAT",
+    "zerotier_ip": "10.147.17.157"
+  },
+  {
+    "site_name": "CHIRGAON",
+    "zerotier_ip": "10.147.17.3"
+  },
+  {
+    "site_name": "GURDASPUR",
+    "zerotier_ip": "10.147.17.106"
+  },
+  {
+    "site_name": "MALANPUR",
+    "zerotier_ip": "10.147.17.207"
+  },
+  {
+    "site_name": "RAIPUR 4",
+    "zerotier_ip": "10.147.17.230"
+  },
+  {
+    "site_name": "JORHAT I",
+    "zerotier_ip": "10.147.17.157"
+  },
+  {
+    "site_name": "MOGA I",
+    "zerotier_ip": "10.147.17.49"
+  },
+  {
+    "site_name": "BHARATPUR",
+    "zerotier_ip": "10.147.17.102"
+  },
+  {
+    "site_name": "BISALPUR",
+    "zerotier_ip": "10.147.17.132"
+  },
+  {
+    "site_name": "DHAMTARI",
+    "zerotier_ip": "10.147.17.45"
+  },
+  {
+    "site_name": "FAIZABAD",
+    "zerotier_ip": "10.147.17.122"
+  },
+  {
+    "site_name": "SONEPUR",
+    "zerotier_ip": "10.147.17.146"
+  },
+  {
+    "site_name": "HISSAR",
+    "zerotier_ip": "10.147.17.98"
+  },
+  {
+    "site_name": "DEHRA",
+    "zerotier_ip": "10.147.17.43"
+  },
+  {
+    "site_name": "PEDKAKANI",
+    "zerotier_ip": "10.147.17.110"
+  },
+  {
+    "site_name": "MORENA-2",
+    "zerotier_ip": "10.147.17.167"
+  },
+  {
+    "site_name": "GADAG-I",
+    "zerotier_ip": "10.147.17.2"
+  },
+  {
+    "site_name": "DUMARIAGANJ",
+    "zerotier_ip": "10.147.17.103"
+  },
+  {
+    "site_name": "BANDA",
+    "zerotier_ip": "10.147.17.170"
+  },
+  {
+    "site_name": "NANDYAL",
+    "zerotier_ip": "10.147.17.131"
+  },
+  {
+    "site_name": "Panihati",
+    "zerotier_ip": "10.147.17.201"
+  },
+  {
+    "site_name": "PITHAMPUR",
+    "zerotier_ip": "10.147.17.175"
+  },
+  {
+    "site_name": "MAKSI(PEG)",
+    "zerotier_ip": "10.147.17.130"
+  },
+  {
+    "site_name": "NARAINGARH",
+    "zerotier_ip": "10.147.17.62"
+  },
+  {
+    "site_name": "ROBERTSGANJ",
+    "zerotier_ip": "10.147.17.176"
+  },
+  {
+    "site_name": "SIRHIND",
+    "zerotier_ip": "10.147.17.229"
+  },
+  {
+    "site_name": "VADLAMUDI",
+    "zerotier_ip": "10.147.17.190"
+  },
+  {
+    "site_name": "SHEOPURKALAN I",
+    "zerotier_ip": "10.147.17.166"
+  },
+  {
+    "site_name": "ABOHAR-I",
+    "zerotier_ip": "10.147.17.147"
+  }
+]

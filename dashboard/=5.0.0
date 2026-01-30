@@ -1,0 +1,7 @@
+Collecting plotly
+  Using cached plotly-6.5.0-py3-none-any.whl.metadata (8.5 kB)
+Requirement already satisfied: narwhals>=1.15.1 in ./.venv/lib/python3.12/site-packages (from plotly) (2.12.0)
+Requirement already satisfied: packaging in ./.venv/lib/python3.12/site-packages (from plotly) (25.0)
+Using cached plotly-6.5.0-py3-none-any.whl (9.9 MB)
+Installing collected packages: plotly
+Successfully installed plotly-6.5.0

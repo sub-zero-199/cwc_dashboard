@@ -1,0 +1,77 @@
+{
+  "barhi|10.147.17.84": {
+    "site_name": "barhi",
+    "zerotier_ip": "10.147.17.84",
+    "completed_at": "2025-11-21T18:18:53.933970"
+  },
+  "bijnor|10.147.17.225": {
+    "site_name": "bijnor",
+    "zerotier_ip": "10.147.17.225",
+    "completed_at": "2025-11-21T18:19:06.260023"
+  },
+  "edathala,aluva|10.147.17.80": {
+    "site_name": "edathala,aluva",
+    "zerotier_ip": "10.147.17.80",
+    "completed_at": "2025-11-21T18:19:18.817715"
+  },
+  "gadwal(peg)|10.147.17.70": {
+    "site_name": "gadwal(peg)",
+    "zerotier_ip": "10.147.17.70",
+    "completed_at": "2025-11-21T18:19:30.120496"
+  },
+  "jahangirabad-i|10.147.17.59": {
+    "site_name": "jahangirabad-i",
+    "zerotier_ip": "10.147.17.59",
+    "completed_at": "2025-11-21T18:22:38.941456"
+  },
+  "jaspur|10.147.17.33": {
+    "site_name": "jaspur",
+    "zerotier_ip": "10.147.17.33",
+    "completed_at": "2025-11-21T18:23:52.476960"
+  },
+  "kadapa (part-i)|10.147.17.55": {
+    "site_name": "kadapa (part-i)",
+    "zerotier_ip": "10.147.17.55",
+    "completed_at": "2025-11-21T18:23:54.011104"
+  },
+  "kakkanad|10.147.17.41": {
+    "site_name": "kakkanad",
+    "zerotier_ip": "10.147.17.41",
+    "completed_at": "2025-11-21T18:24:59.602547"
+  },
+  "kashipur-i|10.147.17.91": {
+    "site_name": "kashipur-i",
+    "zerotier_ip": "10.147.17.91",
+    "completed_at": "2025-11-21T18:25:46.487986"
+  },
+  "kanjikode/pallakad|10.147.17.125": {
+    "site_name": "kanjikode/pallakad",
+    "zerotier_ip": "10.147.17.125",
+    "completed_at": "2025-11-21T18:26:48.386681"
+  },
+  "malda|10.147.17.196": {
+    "site_name": "malda",
+    "zerotier_ip": "10.147.17.196",
+    "completed_at": "2025-11-21T18:27:29.312014"
+  },
+  "singanallur acc and icd|10.147.17.38": {
+    "site_name": "singanallur acc and icd",
+    "zerotier_ip": "10.147.17.38",
+    "completed_at": "2025-11-21T18:29:41.676914"
+  },
+  "sonepat|10.147.17.7": {
+    "site_name": "sonepat",
+    "zerotier_ip": "10.147.17.7",
+    "completed_at": "2025-11-21T18:30:02.055819"
+  },
+  "jahangirabad-ii|10.147.17.29": {
+    "site_name": "jahangirabad-ii",
+    "zerotier_ip": "10.147.17.29",
+    "completed_at": "2025-11-21T18:47:34.158739"
+  },
+  "ropar(peg)|10.147.17.182": {
+    "site_name": "ropar(peg)",
+    "zerotier_ip": "10.147.17.182",
+    "completed_at": "2025-11-21T18:48:12.029118"
+  }
+}

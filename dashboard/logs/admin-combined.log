@@ -1,0 +1,398 @@
+2025-11-26T17:06:08: 
+2025-11-26T17:06:08:   You can now view your Streamlit app in your browser.
+2025-11-26T17:06:08: 
+2025-11-26T17:06:08:   Local URL: http://localhost:8501
+2025-11-26T17:06:08:   Network URL: http://192.168.2.168:8501
+2025-11-26T17:06:08:   External URL: http://49.205.177.202:8501
+2025-11-26T17:06:08: 
+2025-11-26T17:30:09: ⚠️ WARNING: Configuration issues detected:
+2025-11-26T17:30:09:   - SSH_PASSWORD is set to default/weak password
+2025-11-26T17:30:09:   - CAMERA_PASSWORD is set to default/weak password
+2025-11-26T17:30:09: 
+2025-11-26T17:30:09: Please set environment variables or create a .env file with secure passwords
+2025-11-26T17:30:09:   Stopping...
+2025-11-26T17:30:34: 
+2025-11-26T17:30:34:   You can now view your Streamlit app in your browser.
+2025-11-26T17:30:34: 
+2025-11-26T17:30:34:   Local URL: http://localhost:8502
+2025-11-26T17:30:34:   Network URL: http://192.168.2.168:8502
+2025-11-26T17:30:34:   External URL: http://49.205.177.202:8502
+2025-11-26T17:30:34: 
+2025-11-26T17:39:04: 2025-11-26 17:39:04.759 Session with id ae994a3c-c881-4ef8-94c6-abe2a674622f is already connected! Connecting to a new session.
+2025-11-26T17:43:19: ⚠️ WARNING: Configuration issues detected:
+2025-11-26T17:43:19:   - SSH_PASSWORD is set to default/weak password
+2025-11-26T17:43:19:   - CAMERA_PASSWORD is set to default/weak password
+2025-11-26T17:43:19: 
+2025-11-26T17:43:19: Please set environment variables or create a .env file with secure passwords
+2025-11-26T17:43:19:   Stopping...
+2025-11-26T17:43:19: 
+2025-11-26T17:43:19:   You can now view your Streamlit app in your browser.
+2025-11-26T17:43:19: 
+2025-11-26T17:43:19:   Local URL: http://localhost:8501
+2025-11-26T17:43:19:   Network URL: http://192.168.2.168:8501
+2025-11-26T17:43:19:   External URL: http://49.205.177.202:8501
+2025-11-26T17:43:19: 
+2025-11-26T17:47:51: ⚠️ WARNING: Configuration issues detected:
+2025-11-26T17:47:51:   - SSH_PASSWORD is set to default/weak password
+2025-11-26T17:47:51:   - CAMERA_PASSWORD is set to default/weak password
+2025-11-26T17:47:51: 
+2025-11-26T17:47:51: Please set environment variables or create a .env file with secure passwords
+2025-11-26T17:47:51:   Stopping...
+2025-11-26T17:47:52: 
+2025-11-26T17:47:52:   You can now view your Streamlit app in your browser.
+2025-11-26T17:47:52: 
+2025-11-26T17:47:52:   Local URL: http://localhost:8502
+2025-11-26T17:47:52:   Network URL: http://192.168.2.168:8502
+2025-11-26T17:47:52:   External URL: http://49.205.177.202:8502
+2025-11-26T17:47:52: 
+2025-11-26T17:48:12:   Stopping...
+2025-11-26T17:48:16: 
+2025-11-26T17:48:16:   You can now view your Streamlit app in your browser.
+2025-11-26T17:48:16: 
+2025-11-26T17:48:16:   Local URL: http://localhost:8502
+2025-11-26T17:48:16:   Network URL: http://192.168.2.168:8502
+2025-11-26T17:48:16:   External URL: http://49.205.177.202:8502
+2025-11-26T17:48:16: 
+2025-11-26T18:56:29: 2025-11-26 18:56:29.803 Session with id 9eb67f5b-906c-40fa-9932-7ea9ecbcf8c1 is already connected! Connecting to a new session.
+2025-11-26T19:13:20: 2025-11-26 19:13:20.320 Session with id 0095a8f8-4720-4649-9d6d-1759f8315a56 is already connected! Connecting to a new session.
+2025-11-26T19:28:31: 2025-11-26 19:28:31.598 Session with id 0095a8f8-4720-4649-9d6d-1759f8315a56 is already connected! Connecting to a new session.
+2025-11-27T15:26:02: 2025-11-27 15:26:02,950 - database - INFO - Site added: GARDEN REACH
+2025-11-27T15:30:30: 2025-11-27 15:30:30.818 Session with id 14374fe5-cd70-4f77-bb8f-383cd73d1ae9 is already connected! Connecting to a new session.
+2025-11-27T15:40:25: 2025-11-27 15:40:25.381 Session with id 14374fe5-cd70-4f77-bb8f-383cd73d1ae9 is already connected! Connecting to a new session.
+2025-11-27T15:51:33: 2025-11-27 15:51:33.443 Session with id c07e3a82-4029-4c51-a40e-18ac7b4336f6 is already connected! Connecting to a new session.
+2025-11-27T16:01:24: 2025-11-27 16:01:24.564 Session with id c07e3a82-4029-4c51-a40e-18ac7b4336f6 is already connected! Connecting to a new session.
+2025-11-27T17:26:41: 2025-11-27 17:26:41,698 - database - INFO - Site added: GUDIVADA
+2025-11-27T17:28:56: 2025-11-27 17:28:56.826 Session with id 17a87051-4e60-4881-94cd-cfc29983ada1 is already connected! Connecting to a new session.
+2025-11-27T17:34:12: 2025-11-27 17:34:12.459 Session with id 17a87051-4e60-4881-94cd-cfc29983ada1 is already connected! Connecting to a new session.
+2025-11-28T13:54:56: 2025-11-28 13:54:56,822 - database - INFO - Site added: NARGUND
+2025-11-28T14:56:55: 2025-11-28 14:56:55,375 - database - INFO - Site added: CHARKHI DADRI
+2025-11-28T14:59:10: 2025-11-28 14:59:10,241 - database - INFO - Site added: SIKAR
+2025-11-28T15:31:07: 2025-11-28 15:31:07.033 Session with id 66d0911c-e2f4-4589-87b1-3578e3f29290 is already connected! Connecting to a new session.
+2025-11-28T16:26:09: 2025-11-28 16:26:09,404 - database - INFO - Site added: KHAGARIA
+2025-11-28T16:33:43: 2025-11-28 16:33:43.839 Session with id 197da8a7-6d17-4291-9f32-b4784aad5560 is already connected! Connecting to a new session.
+2025-11-29T11:20:42: 2025-11-29 11:20:42,334 - database - INFO - Site added: LADWA
+2025-11-29T11:33:07: 2025-11-29 11:33:07,110 - database - INFO - Site added: CHHINDWARA(PEG)
+2025-11-29T13:32:07: 2025-11-29 13:32:07.279 Please replace `use_container_width` with `width`.
+2025-11-29T13:32:07: 
+2025-11-29T13:32:07: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T13:32:07: 
+2025-11-29T13:32:07: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-29T13:35:17: 2025-11-29 13:35:17.609 Please replace `use_container_width` with `width`.
+2025-11-29T13:35:17: 
+2025-11-29T13:35:17: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T13:35:17: 
+2025-11-29T13:35:17: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-29T13:35:39: 2025-11-29 13:35:39.623 Please replace `use_container_width` with `width`.
+2025-11-29T13:35:39: 
+2025-11-29T13:35:39: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T13:35:39: 
+2025-11-29T13:35:39: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-29T13:37:43: 2025-11-29 13:37:43.282 Please replace `use_container_width` with `width`.
+2025-11-29T13:37:43: 
+2025-11-29T13:37:43: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T13:37:43: 
+2025-11-29T13:37:43: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-29T13:45:16: 2025-11-29 13:45:16.040 Please replace `use_container_width` with `width`.
+2025-11-29T13:45:16: 
+2025-11-29T13:45:16: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T13:45:16: 
+2025-11-29T13:45:16: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-29T13:50:21: 2025-11-29 13:50:21.841 Please replace `use_container_width` with `width`.
+2025-11-29T13:50:21: 
+2025-11-29T13:50:21: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T13:50:21: 
+2025-11-29T13:50:21: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-11-29T14:09:09: 2025-11-29 14:09:09.895 Please replace `use_container_width` with `width`.
+2025-11-29T14:09:09: 
+2025-11-29T14:09:09: `use_container_width` will be removed after 2025-12-31.
+2025-11-29T14:09:09: 
+2025-11-29T14:09:09: For `use_container_width=True`, use `width='stretch'`. For `use_container_width=False`, use `width='content'`.
+2025-12-01T13:01:24: 2025-12-01 13:01:24,533 - database - INFO - Site added: KAIKALUR
+2025-12-01T13:05:41: 2025-12-01 13:05:41,350 - database - INFO - Site added: KHARAGPUR
+2025-12-01T13:44:35: 2025-12-01 13:44:35,264 - database - INFO - Site added: SOUNDATTI
+2025-12-01T18:51:17: 2025-12-01 18:51:17,984 - database - INFO - Site added: BALAGHAT
+2025-12-01T18:51:46: 2025-12-01 18:51:46,425 - database - WARNING - Site already exists: BALAGHAT
+2025-12-02T15:36:04: 2025-12-02 15:36:04,252 - database - INFO - Site added: AMBERNATH
+2025-12-02T15:39:30: 2025-12-02 15:39:30.051 Session with id 4431173d-9cc9-497c-9901-5b67c830855c is already connected! Connecting to a new session.
+2025-12-02T16:25:30: 2025-12-02 16:25:30,979 - database - INFO - Site added: BHOGPUR
+2025-12-02T16:33:44: 2025-12-02 16:33:44.967 Session with id 2d3abbbb-36d5-46fb-b7bc-f0a490a9d8ae is already connected! Connecting to a new session.
+2025-12-02T16:38:17: 2025-12-02 16:38:17.472 Session with id 2d3abbbb-36d5-46fb-b7bc-f0a490a9d8ae is already connected! Connecting to a new session.
+2025-12-02T16:44:53: 2025-12-02 16:44:53,479 - database - INFO - Site added: GULBARGA II
+2025-12-02T16:53:28: 2025-12-02 16:53:28.001 Session with id b9c44c7c-25af-4194-b77c-0a563c039ac3 is already connected! Connecting to a new session.
+2025-12-02T16:58:49: 2025-12-02 16:58:49.756 Session with id 82593cb6-bd51-4da9-84b4-c65d0d4a23b4 is already connected! Connecting to a new session.
+2025-12-03T13:35:43: 
+2025-12-03T13:35:43:   You can now view your Streamlit app in your browser.
+2025-12-03T13:35:43: 
+2025-12-03T13:35:43:   Local URL: http://localhost:8502
+2025-12-03T13:35:43:   Network URL: http://192.168.2.168:8502
+2025-12-03T13:35:43:   External URL: http://49.205.177.202:8502
+2025-12-03T13:35:43: 
+2025-12-03T13:36:46:   Stopping...
+2025-12-03T13:36:47: 
+2025-12-03T13:36:47:   You can now view your Streamlit app in your browser.
+2025-12-03T13:36:47: 
+2025-12-03T13:36:47:   Local URL: http://localhost:8502
+2025-12-03T13:36:47:   Network URL: http://192.168.2.168:8502
+2025-12-03T13:36:47:   External URL: http://49.205.177.202:8502
+2025-12-03T13:36:47: 
+2025-12-03T15:53:31: ⚠️ WARNING: Configuration issues detected:
+2025-12-03T15:53:31:   - SSH_PASSWORD is set to default/weak password
+2025-12-03T15:53:31:   - CAMERA_PASSWORD is set to default/weak password
+2025-12-03T15:53:31: 
+2025-12-03T15:53:31: Please set environment variables or create a .env file with secure passwords
+2025-12-03T15:53:31:   Stopping...
+2025-12-03T15:53:31: Traceback (most recent call last):
+2025-12-03T15:53:31:   File "<frozen runpy>", line 189, in _run_module_as_main
+2025-12-03T15:53:31:   File "<frozen runpy>", line 148, in _get_module_details
+2025-12-03T15:53:31:   File "<frozen runpy>", line 112, in _get_module_details
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/__init__.py", line 78, in <module>
+2025-12-03T15:53:31:     from streamlit.delta_generator import DeltaGenerator as _DeltaGenerator
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/delta_generator.py", line 33, in <module>
+2025-12-03T15:53:31:     from streamlit import (
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/cursor.py", line 20, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime.scriptrunner_utils.script_run_context import get_script_run_ctx
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/runtime/__init__.py", line 17, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime.runtime import Runtime, RuntimeConfig, RuntimeState
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/runtime/runtime.py", line 29, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime.app_session import AppSession
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/runtime/app_session.py", line 41, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime import caching
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/runtime/caching/__init__.py", line 19, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime.caching.cache_data_api import (
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/runtime/caching/cache_data_api.py", line 37, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime.caching.cache_errors import CacheError, CacheKeyNotFoundError
+2025-12-03T15:53:31:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/runtime/caching/cache_errors.py", line 21, in <module>
+2025-12-03T15:53:31:     from streamlit.runtime.caching.cache_type import CacheType, get_decorator_api_name
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap>", line 1262, in _find_spec
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap_external>", line 1528, in find_spec
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap_external>", line 1502, in _get_spec
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap_external>", line 1634, in find_spec
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap_external>", line 161, in _path_isfile
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap_external>", line 153, in _path_is_mode_type
+2025-12-03T15:53:31:   File "<frozen importlib._bootstrap_external>", line 147, in _path_stat
+2025-12-03T15:53:31: KeyboardInterrupt
+2025-12-03T16:12:55: 
+2025-12-03T16:12:55:   You can now view your Streamlit app in your browser.
+2025-12-03T16:12:55: 
+2025-12-03T16:12:55:   Local URL: http://localhost:8501
+2025-12-03T16:12:55:   Network URL: http://192.168.2.168:8501
+2025-12-03T16:12:55:   External URL: http://49.205.177.202:8501
+2025-12-03T16:12:55: 
+2025-12-03T16:13:45: ⚠️ WARNING: Configuration issues detected:
+2025-12-03T16:13:45:   - SSH_PASSWORD is set to default/weak password
+2025-12-03T16:13:45:   - CAMERA_PASSWORD is set to default/weak password
+2025-12-03T16:13:45: 
+2025-12-03T16:13:45: Please set environment variables or create a .env file with secure passwords
+2025-12-03T16:13:45:   Stopping...
+2025-12-03T16:13:46: 
+2025-12-03T16:13:46:   You can now view your Streamlit app in your browser.
+2025-12-03T16:13:46: 
+2025-12-03T16:13:46:   Local URL: http://localhost:8502
+2025-12-03T16:13:46:   Network URL: http://192.168.2.168:8502
+2025-12-03T16:13:46:   External URL: http://49.205.177.202:8502
+2025-12-03T16:13:46: 
+2025-12-03T16:20:16: 2025-12-03 16:20:16.170 Session with id 13720025-3543-401f-91e4-5cffca6347d0 is already connected! Connecting to a new session.
+2025-12-03T16:25:51: 2025-12-03 16:25:51.387 Session with id 66329f2c-f2f4-4556-964b-0c5705850b29 is already connected! Connecting to a new session.
+2025-12-04T12:32:08: 
+2025-12-04T12:32:08:   You can now view your Streamlit app in your browser.
+2025-12-04T12:32:08: 
+2025-12-04T12:32:08:   Local URL: http://localhost:8502
+2025-12-04T12:32:08:   Network URL: http://192.168.2.168:8502
+2025-12-04T12:32:08:   External URL: http://49.205.177.202:8502
+2025-12-04T12:32:08: 
+2025-12-04T12:32:24:   Stopping...
+2025-12-04T12:32:25: 
+2025-12-04T12:32:25:   You can now view your Streamlit app in your browser.
+2025-12-04T12:32:25: 
+2025-12-04T12:32:25:   Local URL: http://localhost:8502
+2025-12-04T12:32:25:   Network URL: http://192.168.2.168:8502
+2025-12-04T12:32:25:   External URL: http://49.205.177.202:8502
+2025-12-04T12:32:25: 
+2025-12-04T14:19:23: 2025-12-04 14:19:23,766 - database - INFO - Site added: JHUNJHUNU
+2025-12-04T15:49:44: 
+2025-12-04T15:49:44:   You can now view your Streamlit app in your browser.
+2025-12-04T15:49:44: 
+2025-12-04T15:49:44:   Local URL: http://localhost:8501
+2025-12-04T15:49:44:   Network URL: http://192.168.2.168:8501
+2025-12-04T15:49:44:   External URL: http://49.205.177.202:8501
+2025-12-04T15:49:44: 
+2025-12-04T15:49:49:   Stopping...
+2025-12-04T15:49:50: 
+2025-12-04T15:49:50:   You can now view your Streamlit app in your browser.
+2025-12-04T15:49:50: 
+2025-12-04T15:49:50:   Local URL: http://localhost:8502
+2025-12-04T15:49:50:   Network URL: http://192.168.2.168:8502
+2025-12-04T15:49:50:   External URL: http://49.205.177.202:8502
+2025-12-04T15:49:50: 
+2025-12-04T17:30:37: 2025-12-04 17:30:37,069 - database - INFO - Site added: MOHALI GATE
+2025-12-04T17:31:04: 2025-12-04 17:31:04,551 - database - INFO - Site added: MOHALI WB
+2025-12-04T19:43:52: 2025-12-04 19:43:52,395 - database - INFO - Site added: SIDDIPET
+2025-12-05T18:08:46: 2025-12-05 18:08:46,614 - database - INFO - Site added: BIDAR
+2025-12-05T18:49:44: 2025-12-05 18:49:44.294 Session with id 4a253494-15ac-405d-9cad-1e199edb04cf is already connected! Connecting to a new session.
+2025-12-06T16:15:53: 2025-12-06 16:15:53,717 - database - INFO - Site added: RAMPUR
+2025-12-06T16:16:37: 2025-12-06 16:16:37,968 - database - INFO - Site added: MANDI GOVINDGARH
+2025-12-06T16:17:56: 2025-12-06 16:17:56,817 - database - INFO - Site added: BURHANPUR
+2025-12-06T19:36:53: 2025-12-06 19:36:53,013 - database - INFO - Site added: GOLA GOKARNATH
+2025-12-08T12:45:49: 2025-12-08 12:45:49,712 - database - INFO - Site added: SANRANGPUR I
+2025-12-08T12:46:23: 2025-12-08 12:46:23,735 - database - INFO - Site added: SANRANGPUR II
+2025-12-08T12:47:18: 2025-12-08 12:47:18,169 - database - INFO - Site added: PATHANKOT DB
+2025-12-08T13:55:35: 2025-12-08 13:55:35,024 - database - INFO - Site added: SORBHOG
+2025-12-08T18:38:28: 2025-12-08 18:38:28,901 - database - INFO - Site added: BALASORE II
+2025-12-09T17:37:09: 2025-12-09 17:37:09,165 - database - INFO - Site added: INDRI
+2025-12-10T10:33:25: ⚠️ WARNING: Configuration issues detected:
+2025-12-10T10:33:25:   - SSH_PASSWORD is set to default/weak password
+2025-12-10T10:33:25:   - CAMERA_PASSWORD is set to default/weak password
+2025-12-10T10:33:25: 
+2025-12-10T10:33:25: Please set environment variables or create a .env file with secure passwords
+2025-12-10T10:33:25:   Stopping...
+2025-12-10T10:33:25: Traceback (most recent call last):
+2025-12-10T10:33:25:   File "<frozen runpy>", line 189, in _run_module_as_main
+2025-12-10T10:33:25:   File "<frozen runpy>", line 148, in _get_module_details
+2025-12-10T10:33:25:   File "<frozen runpy>", line 112, in _get_module_details
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/__init__.py", line 78, in <module>
+2025-12-10T10:33:25:     from streamlit.delta_generator import DeltaGenerator as _DeltaGenerator
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/delta_generator.py", line 74, in <module>
+2025-12-10T10:33:25:     from streamlit.elements.plotly_chart import PlotlyMixin
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/elements/plotly_chart.py", line 67, in <module>
+2025-12-10T10:33:25:     configure_streamlit_plotly_theme()
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/streamlit/elements/lib/streamlit_plotly_theme.py", line 102, in configure_streamlit_plotly_theme
+2025-12-10T10:33:25:     pio.templates["streamlit"] = go.layout.Template(
+2025-12-10T10:33:25:                                  ^^^^^^^^^^^^^^^^^^
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/_plotly_utils/importers.py", line 36, in __getattr__
+2025-12-10T10:33:25:     class_module = importlib.import_module(rel_module, parent_name)
+2025-12-10T10:33:25:                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-12-10T10:33:25:   File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module
+2025-12-10T10:33:25:     return _bootstrap._gcd_import(name[level:], package, level)
+2025-12-10T10:33:25:            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/plotly/graph_objs/layout/_template.py", line 4, in <module>
+2025-12-10T10:33:25:     from plotly.basedatatypes import BaseLayoutHierarchyType as _BaseLayoutHierarchyType
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/plotly/basedatatypes.py", line 10, in <module>
+2025-12-10T10:33:25:     from _plotly_utils.utils import (
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/_plotly_utils/utils.py", line 9, in <module>
+2025-12-10T10:33:25:     from _plotly_utils.basevalidators import (
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/_plotly_utils/basevalidators.py", line 10, in <module>
+2025-12-10T10:33:25:     import narwhals.stable.v1 as nw
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/__init__.py", line 5, in <module>
+2025-12-10T10:33:25:     from narwhals import dependencies, dtypes, exceptions, selectors
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/selectors.py", line 7, in <module>
+2025-12-10T10:33:25:     from narwhals.expr import Expr
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/expr.py", line 17, in <module>
+2025-12-10T10:33:25:     from narwhals.translate import to_native
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/translate.py", line 8, in <module>
+2025-12-10T10:33:25:     from narwhals import plugins
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/plugins.py", line 7, in <module>
+2025-12-10T10:33:25:     from narwhals._compliant import CompliantNamespace
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/_compliant/__init__.py", line 3, in <module>
+2025-12-10T10:33:25:     from narwhals._compliant.dataframe import (
+2025-12-10T10:33:25:   File "/home/lynkit/Desktop/Dashboard/.venv/lib/python3.12/site-packages/narwhals/_compliant/dataframe.py", line 7, in <module>
+2025-12-10T10:33:25:     from narwhals._compliant.typing import (
+2025-12-10T10:33:25:   File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+2025-12-10T10:33:25:   File "<frozen importlib._bootstrap>", line 1331, in _find_and_load_unlocked
+2025-12-10T10:33:25:   File "<frozen importlib._bootstrap>", line 935, in _load_unlocked
+2025-12-10T10:33:25:   File "<frozen importlib._bootstrap_external>", line 991, in exec_module
+2025-12-10T10:33:25:   File "<frozen importlib._bootstrap_external>", line 1087, in get_code
+2025-12-10T10:33:25:   File "<frozen importlib._bootstrap_external>", line 1187, in get_data
+2025-12-10T10:33:25: KeyboardInterrupt
+2025-12-10T12:24:58: 
+2025-12-10T12:24:58:   You can now view your Streamlit app in your browser.
+2025-12-10T12:24:58: 
+2025-12-10T12:24:58:   Local URL: http://localhost:8502
+2025-12-10T12:24:58:   Network URL: http://192.168.2.168:8502
+2025-12-10T12:24:58:   External URL: http://49.205.177.202:8502
+2025-12-10T12:24:58: 
+2025-12-10T12:26:15:   Stopping...
+2025-12-10T12:26:15: 
+2025-12-10T12:26:15:   You can now view your Streamlit app in your browser.
+2025-12-10T12:26:15: 
+2025-12-10T12:26:15:   Local URL: http://localhost:8502
+2025-12-10T12:26:15:   Network URL: http://192.168.2.168:8502
+2025-12-10T12:26:15:   External URL: http://49.205.177.202:8502
+2025-12-10T12:26:15: 
+2025-12-11T17:18:17: 2025-12-11 17:18:17,620 - database - INFO - Site added: VIRUDHUNAGAR GATE
+2025-12-11T19:06:53: 2025-12-11 19:06:53.500 Session with id da3b7fa1-fdfb-484d-a829-0b403ad47228 is already connected! Connecting to a new session.
+2025-12-12T14:44:48: 2025-12-12 14:44:48,256 - database - INFO - Site added: BILASPUR I
+2025-12-15T12:28:34: 
+2025-12-15T12:28:34:   You can now view your Streamlit app in your browser.
+2025-12-15T12:28:34: 
+2025-12-15T12:28:34:   Local URL: http://localhost:8502
+2025-12-15T12:28:34:   Network URL: http://192.168.2.168:8502
+2025-12-15T12:28:34:   External URL: http://49.205.177.202:8502
+2025-12-15T12:28:34: 
+2025-12-15T12:38:28: 2025-12-15 12:38:28,242 - database - INFO - Site added: HARDOI (PEG)
+2025-12-15T12:39:17: 2025-12-15 12:39:17,289 - database - INFO - Site added: RAIGARH I
+2025-12-15T12:39:57: 2025-12-15 12:39:57,946 - database - WARNING - Site already exists: RAIGARH I
+2025-12-15T12:40:20: 2025-12-15 12:40:20,007 - database - INFO - Site added: CHOMU
+2025-12-15T12:41:10: 2025-12-15 12:41:10,628 - database - INFO - Site added: RAIGARH II
+2025-12-15T12:41:51: 2025-12-15 12:41:51,816 - database - INFO - Site added: DEOLI
+2025-12-15T12:42:28: 2025-12-15 12:42:28,126 - database - INFO - Site added: DHUBRI
+2025-12-15T12:43:32: 2025-12-15 12:43:32,678 - database - INFO - Site added: VIRUDHUNAGAR(PEG)
+2025-12-15T12:44:38: 2025-12-15 12:44:38,399 - database - WARNING - Site already exists: BILASPUR I
+2025-12-15T12:45:31: 2025-12-15 12:45:31,057 - database - INFO - Site added: HUBLI I
+2025-12-15T12:46:10: 2025-12-15 12:46:10,578 - database - INFO - Site added: BELGAUM
+2025-12-15T12:47:27: 2025-12-15 12:47:27,177 - database - INFO - Site added: HOSHIARPUR
+2025-12-15T12:48:21: 2025-12-15 12:48:21,244 - database - INFO - Site added: DHARWAD GATE
+2025-12-15T12:48:45: 2025-12-15 12:48:45,103 - database - INFO - Site added: DHARWAD WB
+2025-12-15T12:49:23: 2025-12-15 12:49:23,803 - database - INFO - Site added: THOOTHUKUDI CFS
+2025-12-15T12:50:39: 2025-12-15 12:50:39,378 - database - INFO - Site added: BILASPUR II (PEG)
+2025-12-15T12:51:42: 2025-12-15 12:51:42,558 - database - INFO - Site added: BIKANER II
+2025-12-15T12:53:57: 2025-12-15 12:53:57,140 - database - INFO - Site added: BAHRAICH
+2025-12-15T12:54:35: 2025-12-15 12:54:35,117 - database - INFO - Site added: BARAN
+2025-12-15T12:55:42: 2025-12-15 12:55:42,555 - database - INFO - Site added: DIMAPUR
+2025-12-15T12:56:47: 2025-12-15 12:56:47,048 - database - INFO - Site added: BHATAPARA I
+2025-12-15T12:57:36: 2025-12-15 12:57:36,455 - database - INFO - Site added: BHATAPARA II
+2025-12-15T12:59:36: 2025-12-15 12:59:36,416 - database - INFO - Site added: SHEOPURKALAN I
+2025-12-17T12:10:37: 2025-12-17 12:10:37,549 - database - INFO - Site added: CUDDALORE 2
+2025-12-18T14:59:54: 2025-12-18 14:59:54,168 - database - INFO - Site added: JORHAT
+2025-12-18T15:00:10: 2025-12-18 15:00:10,869 - database - WARNING - Site already exists: JORHAT
+2025-12-18T15:23:03: 2025-12-18 15:23:03.917 Session with id 6f799641-69ad-4161-88db-b39d0285de42 is already connected! Connecting to a new session.
+2025-12-20T16:33:23: 2025-12-20 16:33:23,266 - database - INFO - Site added: CHIRGAON
+2025-12-24T15:45:43: 
+2025-12-24T15:45:43:   You can now view your Streamlit app in your browser.
+2025-12-24T15:45:43: 
+2025-12-24T15:45:43:   Local URL: http://localhost:8502
+2025-12-24T15:45:43:   Network URL: http://192.168.2.168:8502
+2025-12-24T15:45:43:   External URL: http://49.205.177.202:8502
+2025-12-24T15:45:43: 
+2025-12-24T18:55:03: 2025-12-24 18:55:03,354 - database - INFO - Site added: GURDASPUR
+2025-12-24T18:55:45: 2025-12-24 18:55:45,409 - database - INFO - Site added: MALANPUR
+2025-12-24T18:56:40: 2025-12-24 18:56:40,738 - database - INFO - Site added: RAIPUR 4
+2025-12-24T18:57:16: 2025-12-24 18:57:16,579 - database - INFO - Site added: JORHAT I
+2025-12-24T18:58:42: 2025-12-24 18:58:42,805 - database - INFO - Site added: MOGA I
+2025-12-24T18:58:46: 2025-12-24 18:58:46,652 - database - WARNING - Site already exists: MOGA I
+2025-12-24T18:59:43: 2025-12-24 18:59:43,117 - database - INFO - Site added: BHARATPUR
+2025-12-24T19:00:53: 2025-12-24 19:00:53,257 - database - INFO - Site added: BISALPUR
+2025-12-24T19:01:12: 2025-12-24 19:01:12,305 - database - INFO - Site added: DHAMTARI
+2025-12-24T19:02:22: 2025-12-24 19:02:22,134 - database - INFO - Site added: FAIZABAD
+2025-12-24T19:03:12: 2025-12-24 19:03:12,010 - database - INFO - Site added: SONEPUR
+2025-12-24T19:03:59: 2025-12-24 19:03:59,405 - database - WARNING - Site already exists: SONEPUR
+2025-12-24T19:04:17: 2025-12-24 19:04:17,138 - database - INFO - Site added: HISSAR
+2025-12-24T19:05:20: 2025-12-24 19:05:20,208 - database - INFO - Site added: DEHRA
+2025-12-24T19:06:38: 2025-12-24 19:06:38,241 - database - INFO - Site added: PEDKAKANI
+2025-12-30T14:33:48: 
+2025-12-30T14:33:48:   You can now view your Streamlit app in your browser.
+2025-12-30T14:33:48: 
+2025-12-30T14:33:48:   Local URL: http://localhost:8502
+2025-12-30T14:33:48:   Network URL: http://192.168.2.168:8502
+2025-12-30T14:33:48:   External URL: http://49.205.177.202:8502
+2025-12-30T14:33:48: 
+2026-01-02T18:06:23: 2026-01-02 18:06:23,073 - database - INFO - Site added: MORENA
+2026-01-02T18:10:12: 2026-01-02 18:10:12,176 - database - INFO - Site added: MAKSI
+2026-01-02T18:12:26: 2026-01-02 18:12:26,602 - database - INFO - Site added: GADAG
+2026-01-02T18:19:59: 2026-01-02 18:19:59,157 - database - INFO - Site added: DUMARIAGANJ
+2026-01-02T18:21:28: 2026-01-02 18:21:28,617 - database - INFO - Site added: BANDA
+2026-01-02T18:31:12: 2026-01-02 18:31:12,894 - database - INFO - Site added: NANDYAL
+2026-01-02T18:37:21: 2026-01-02 18:37:21,940 - database - INFO - Site added: PANIHATI
+2026-01-02T18:37:59: 2026-01-02 18:37:59,065 - database - INFO - Site 191 and all related data deleted
+2026-01-02T18:42:03: 2026-01-02 18:42:03,774 - database - INFO - Site added: PITHAMPUR
+2026-01-02T18:42:19: 2026-01-02 18:42:19,911 - database - WARNING - Site already exists: PITHAMPUR
+2026-01-02T18:57:35: 2026-01-02 18:57:35,799 - database - INFO - Site added: MAKSI(PEG)
+2026-01-02T18:58:24: 2026-01-02 18:58:24,242 - database - INFO - Site 186 and all related data deleted
+2026-01-02T19:00:35: 2026-01-02 19:00:35,335 - database - INFO - Site added: NARAINGARH
+2026-01-02T19:02:44: 2026-01-02 19:02:44,867 - database - INFO - Site added: ROBERTSGANJ
+2026-01-02T19:21:15: 2026-01-02 19:21:15,378 - database - INFO - Site added: SIRHIND
+2026-01-02T19:24:15: 2026-01-02 19:24:15,709 - database - INFO - Site added: VADLAMUDI
+2026-01-12T18:17:41: 2026-01-12 18:17:41,494 - database - INFO - Site 168 and all related data deleted
+2026-01-12T18:18:13: 2026-01-12 18:18:13,941 - database - INFO - Site added: SHEOPURKALAN I
+2026-01-12T18:47:17: 2026-01-12 18:47:17,433 - database - INFO - Site added: ABOHAR-I
